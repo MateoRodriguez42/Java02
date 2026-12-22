@@ -1,3 +1,5 @@
+SET NAMES utf8mb4;
+
 USE rescate_fauna;
 
 CREATE TABLE IF NOT EXISTS paciente (
